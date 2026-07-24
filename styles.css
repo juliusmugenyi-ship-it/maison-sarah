@@ -1,0 +1,37 @@
+body {
+  background-color: #f5f5f5;
+  color: #222;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+header,
+footer {
+  background-color: #222;
+  color: #fff;
+}
+
+h1,
+h2 {
+  color: #7a3e00;
+}
+
+nav a {
+  color: #121076;
+  text-decoration: none;
+}
+
+.brand {
+  font-weight: bold;
+  font-size: 1.5rem;
+  color: #de9e08;
+}
+
+.tagline {
+  font-style: italic;
+  color: #555555;
+}
+
+.price {
+  color: #146d09;
+  font-weight: bold;
+}
