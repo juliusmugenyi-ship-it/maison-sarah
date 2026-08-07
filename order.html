@@ -36,10 +36,114 @@
     <main>
       <h1 style="color: darkblue" class="brand">Pre-Order</h1>
 
-      <p>
+      <form>
+        <label for="customer-name">Your name</label>
+        <input
+          type="text"
+          id="customer-name"
+          name="customer-name"
+          required
+          placeholder="Enter your Name"
+        />
+
+        <input
+          type="radio"
+          id="day-Tuesday"
+          name="pickup-day"
+          value="Tuesday"
+        />
+        <label for="day-Tuesday">Tuesday</label>
+
+        <input
+          type="radio"
+          id="day-wednesyday"
+          name="pickup-day"
+          value="wednesday"
+        />
+        <label for="day-wednesyday">wednesday</label>
+
+        <input
+          type="radio"
+          id="day-Thursday"
+          name="pickup-day"
+          value="Thursday"
+        />
+        <label for="day-Thursday">Thursday</label>
+
+        <input type="radio" id="day-Friday" name="pickup-day" value="Friday" />
+        <label for="day-Friday">Friday</label>
+
+        <input
+          type="radio"
+          id="day-saturday"
+          name="pickup-day"
+          value="saturday"
+        />
+        <label for="day-saturday">Saturday</label>
+
+        <input type="radio" id="day-sunday" name="pickup-day" value="sunday" />
+        <label for="day-sunday">Sunday</label>
+
+        <select name="pickup-time" id="pickup-time">
+          <option>10:00</option>
+          <option>11:00</option>
+          <option>12:00</option>
+          <option>1:00</option>
+          <option>2:00</option>
+        </select>
+
+        <fieldset>
+          <legend>Order Here</legend>
+
+          <div class="choice">
+            <input type="checkbox" id="coffee" name="coffee" />
+            <label for="coffee">Coffee</label>
+
+            <input type="checkbox" id="tea" name="tea" />
+            <label for="tea">Tea</label>
+
+            <input type="checkbox" id="hot chocolate" name="hot chocolate" />
+            <label for="hot chocolate">Hot Chocolate</label>
+
+            <input type="checkbox" id="cake" name="cake" />
+            <label for="cake">Cake</label>
+
+            <input type="checkbox" id="cheesecake" name="cheesecake" />
+            <label for="cheesecake">Cheesecake</label>
+
+            <input type="checkbox" id="banana bread" name="banana bread" />
+            <label for="banana bread">Banana Bread</label>
+
+            <input type="checkbox" id="muffin" name="muffin" />
+            <label for="muffin">Muffin</label>
+
+            <input type="checkbox" id="croissant" name="croissant" />
+            <label for="croissant">Croissant</label>
+
+            <input type="checkbox" id="sourdough" name="sourdough" />
+            <label for="sourdough">Sourdough</label>
+
+            <input type="checkbox" id="toast" name="toast" />
+            <label for="toast">Toast</label>
+
+            <input type="checkbox" id="pretzel" name="pretzel" />
+            <label for="pretzel">Pretzel</label>
+
+            <input type="checkbox" id="baguette" name="baguette" />
+            <label for="baguette">Baguette</label>
+          </div>
+
+          <label for="notes">Notes</label>
+          <textarea id="notes" name="notes"></textarea>
+
+          <button type="submit">Submit Order</button>
+        </fieldset>
+      </form>
+
+      <!-- <p>
         Our online pre-order form is coming soon. Please check back later to
         place your order.
-      </p>
+      </p> -->
     </main>
 
     <footer>
